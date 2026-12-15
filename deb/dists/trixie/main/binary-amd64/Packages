@@ -235,6 +235,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp74-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1528
+Depends: libc6 (>= 2.17), lsphp74-common, lsphp74-igbinary, lsphp74-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp74-relay-0.63.0-php7.4-trixie_amd64.deb
+Size: 594300
+MD5sum: 56547eea81cafc84bc643653ecb46a65
+SHA1: 594f3bd157ae32345d6fc60911c480d3445dcee2
+SHA256: 0f62ac167669a77667577353e47d2047a0f83f15fdee063daa0c109a5d97170c
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp80-relay
 Version: 0.20.0
 Architecture: amd64
@@ -463,6 +484,27 @@ Size: 670550
 MD5sum: 1fa6175bb7674b1c186882e7b6442951
 SHA1: c4d85f45fde09f2ac8c0272ba11a26d78f1e0319
 SHA256: 3cc81496faabad13d31db1402610bee9db2f4aed2d3ed7c62021ddabebe93206
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp80-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1872
+Depends: libc6 (>= 2.17), lsphp80-common, lsphp80-igbinary, lsphp80-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp80-relay-0.63.0-php8.0-trixie_amd64.deb
+Size: 680370
+MD5sum: a53d55290f58ac54e0681b423c196261
+SHA1: c56fe1ec49b757710457dd6b7553b194cc3bd8c4
+SHA256: 135fe3842e059547cbcf0a1e55cea50f8b220823274a2bc888064e4744795f65
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -709,6 +751,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp81-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1872
+Depends: libc6 (>= 2.17), lsphp81-common, lsphp81-igbinary, lsphp81-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp81-relay-0.63.0-php8.1-trixie_amd64.deb
+Size: 681072
+MD5sum: 15f0ad9714c61cb04d7379a3f859d794
+SHA1: edda6822a0ca3518896715b955b84be39fca0a4b
+SHA256: c8b2da964d2a6e2fc99233288d3f8115861f3f8dc8353bdf7079310b4652ea9e
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp82-relay
 Version: 0.20.0
 Architecture: amd64
@@ -937,6 +1000,27 @@ Size: 682594
 MD5sum: 0760a8b7d7bdd7f534dc4271e085fb55
 SHA1: 8cc6c05dc3466f29511c1b559ed2410e2b03cf6f
 SHA256: 01335ef8c8236571eaea0a0059a0ac3318556e3f465c1ebb1fb4edf21272581d
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp82-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1888
+Depends: libc6 (>= 2.17), lsphp82-common, lsphp82-igbinary, lsphp82-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp82-relay-0.63.0-php8.2-trixie_amd64.deb
+Size: 691776
+MD5sum: e0089182e63017cece754f1d8f1976e2
+SHA1: a7d992a993bc9580218f8fba1b099b0557d5d64c
+SHA256: fc13df24c5d045d41921f41c6f93efdfbaf7a020c1763d429073993474fcfd9f
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1183,6 +1267,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp83-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1892
+Depends: libc6 (>= 2.17), lsphp83-common, lsphp83-igbinary, lsphp83-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp83-relay-0.63.0-php8.3-trixie_amd64.deb
+Size: 692538
+MD5sum: 1b8b7b366367aa5f906aa3791439fc30
+SHA1: 0a7c50899dd410c9edeb36fcb93ef17ad8e220a7
+SHA256: 5b123a4c6474ddd15836273356e63cbb628e7b6a53a839003362e3e83e4a649d
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp84-relay
 Version: 0.20.0
 Architecture: amd64
@@ -1411,6 +1516,27 @@ Size: 682208
 MD5sum: d1722cdcefd6a0d4f97969f5dadc3455
 SHA1: c399824a2ce8e087998e830f2dc5235f2a49d362
 SHA256: 3dbe001f2d34e4adde8db0c024b03689c36960a90a135f8cc36a12cf8f1dc9b1
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp84-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1904
+Depends: libc6 (>= 2.17), lsphp84-common, lsphp84-igbinary, lsphp84-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp84-relay-0.63.0-php8.4-trixie_amd64.deb
+Size: 692946
+MD5sum: 5563c65269cfa18573eec6bf73d21fc1
+SHA1: 3af7f621f166dafc40ac43e60b26d71b57cfa7be
+SHA256: 8486f3b617202d1bb3a02acc082975b4fd704f1d05501e240ad9aa4da8def80d
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1657,6 +1783,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp85-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1904
+Depends: libc6 (>= 2.17), lsphp85-common, lsphp85-igbinary, lsphp85-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp85-relay-0.63.0-php8.5-trixie_amd64.deb
+Size: 692986
+MD5sum: cb8758b124976d5336fc7fbb800a0da1
+SHA1: bcfbb329bf054144e28a1f9f28620fa4d99b3e21
+SHA256: b0aa508b72b93430d12ae1172e97f153fdd1cb28c66126f0d7f8fb18087d5fc0
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp86-relay
 Version: 0.62.0
 Architecture: amd64
@@ -1669,6 +1816,27 @@ Size: 687244
 MD5sum: 82a352a1977606ee9ac63e8afff96df2
 SHA1: 807901a3589762efe4b563710e4afead5eb3f57f
 SHA256: a6907e64647d483e21b6ca56f06cb88d4d307ca087ea6655aa4571dde701b41d
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp86-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1912
+Depends: libc6 (>= 2.17), lsphp86-common, lsphp86-igbinary, lsphp86-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/trixie/v0.63.0/lsphp86-relay-0.63.0-php8.6-trixie_amd64.deb
+Size: 696544
+MD5sum: ff3ed07c9018959e0e86a98a045ca5b7
+SHA1: eaaffa4d938e9f9f5685ee9f14242deb4faac374
+SHA256: 96946b1d3f5f25a2fbfdc662f79596925993a15b20be2f7d111b3111fff030c8
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1905,6 +2073,26 @@ Size: 20510
 MD5sum: ff05f819d1f87d6a63d910630211af9a
 SHA1: 09936bdc0149e0f24937d349bdb11e658e760c84
 SHA256: 0644ec70a5952002ea9366e335c9440c5e684a2f1756793d8529492f5998104b
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Relay metapackage for PHP 8.6
+ This dependency metapackage pulls in the Relay extension for PHP
+ 8.6.
+License: Proprietary
+
+Package: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 28
+Pre-Depends: php-common
+Depends: php8.6-relay, php8.6-igbinary, php8.6-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Filename: pools/trixie/v0.63.0/php-relay-0.63.0-php8.6-trixie_amd64.deb
+Size: 21810
+MD5sum: 489993f72d687aafb746f4b73317b4c4
+SHA1: 4e0c2e36e7ed20dd93fdc055bd0df23e0fde11b7
+SHA256: faf9e4eda042aeca8dd8d77aea540aa34a27391ee798640b1e3761982ef6565d
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -2189,6 +2377,31 @@ Size: 582912
 MD5sum: a5902620bf42c10bfdbcaec51acf5f3a
 SHA1: 89c111dff8e8f3e5e82d6bfa7299393ee5f145da
 SHA256: b456153afc6678702900a02f8fec077e5218b9e9280aefda75acf0a912e536f7
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php7.4-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1528
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php7.4-common, php7.4-igbinary, php7.4-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php7.4-relay-0.63.0-php7.4-trixie_amd64.deb
+Size: 594466
+MD5sum: fb2d4894389ca3710d769d77bc6d1f3a
+SHA1: 3293fab3d7e14138c49def171b27ed5e462d8391
+SHA256: 48f6caaf28b0880a2d0143c4367e595456168366e73923fba99c202a5020e433
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -2483,6 +2696,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.0-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1872
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.0-common, php8.0-igbinary, php8.0-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.0-relay-0.63.0-php8.0-trixie_amd64.deb
+Size: 680600
+MD5sum: 35ab02c20859bea545773ddeef4f602c
+SHA1: f97b1a30d342dbad14b8c1e3abfe643313ec5621
+SHA256: 7c1690506175de3f921fe6e76be687c04845e7a3ce0cb74505a26053cc299542
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.1-relay
 Source: php-relay
 Version: 0.20.0
@@ -2759,6 +2997,31 @@ Size: 671562
 MD5sum: 95b12db34a041f545d3fa9fdeea59e2e
 SHA1: a9467771893883772de2715b8d76d5a2fcbd8d67
 SHA256: 74c1b6ef4cc5041ca4dde4116fab16118b22866c37c9b316297937e63080d9b6
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.1-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1872
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.1-common, php8.1-igbinary, php8.1-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.1-relay-0.63.0-php8.1-trixie_amd64.deb
+Size: 681184
+MD5sum: 096cab81f2f8d7a020c8d7b2c2791192
+SHA1: 598ff44ebce620c6d7c2d22f304c573ce214c4c9
+SHA256: 80932c1ecbb7697974d690845d0af4f3d579768934055e7c8400143d70959f77
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -3053,6 +3316,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.2-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1888
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.2-common, php8.2-igbinary, php8.2-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.2-relay-0.63.0-php8.2-trixie_amd64.deb
+Size: 691926
+MD5sum: 9fcd90a307da59273f655ec04242aa02
+SHA1: 90b0618a6f6a2df95be19fe415a9d5598a7da349
+SHA256: 7af4081ab61fa16bd36fcc9f69a153b245c282364fde06964e7db929666aae70
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.3-relay
 Source: php-relay
 Version: 0.20.0
@@ -3329,6 +3617,31 @@ Size: 682912
 MD5sum: f5e2b78a753d15e408c210a861fece20
 SHA1: 9c4fcf0579c2d4f6896b395e942b4aa2b3d62efe
 SHA256: d3d681db9e2adbc7572a21de6da335783da42f33b860d73e14773366318fe5f0
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.3-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1892
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.3-common, php8.3-igbinary, php8.3-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.3-relay-0.63.0-php8.3-trixie_amd64.deb
+Size: 692820
+MD5sum: dabf4bdc5bb195c1acffec0e22dfb76b
+SHA1: 0a2e464e691a2e8cb4034cd3401b2ac4f56ac561
+SHA256: f2075b940a61fd9ec65f7d084930b949beff3832733ee1209686cf9fa344f25a
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -3623,6 +3936,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.4-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1904
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.4-common, php8.4-igbinary, php8.4-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.4-relay-0.63.0-php8.4-trixie_amd64.deb
+Size: 692488
+MD5sum: 28ded4ae7a6e4bfea05fa035b18761bb
+SHA1: 763bd1f9a4d148fd9adff204b42f0fb0c421312e
+SHA256: f55d9fafa466b49a60916e06875b55141a64ed24a4de40e23bcd4fec78ac6007
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.5-relay
 Source: php-relay
 Version: 0.20.0
@@ -3908,6 +4246,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.5-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1904
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.5-common, php8.5-igbinary, php8.5-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.5-relay-0.63.0-php8.5-trixie_amd64.deb
+Size: 693216
+MD5sum: 88298624383f5e0e78a008a1285ea023
+SHA1: 21c80e48228a2050e4e8f5bab3dd5f5fa515b9a1
+SHA256: 8ffa3a360b5db00c6732ba2341b9807f5db616b28584fc6f8f56a4bba645c93a
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.6-relay
 Source: php-relay
 Version: 0.62.0
@@ -3924,6 +4287,31 @@ Size: 687390
 MD5sum: ab6a97a0605b023e67f380510b64e93c
 SHA1: b38b64664a706a61b5d1f4524aa671b132d1b952
 SHA256: 13aa0f308a33094c355629e5d44517e4442c14fac6b1d323ce478ef66f45617b
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.6-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: amd64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 1912
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.6-common, php8.6-igbinary, php8.6-msgpack, libhiredis1.1.0 (>= 1.1.0), libck0 (>= 0.7.0)
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/trixie/v0.63.0/php8.6-relay-0.63.0-php8.6-trixie_amd64.deb
+Size: 696782
+MD5sum: 11cae71d766ca1ab7d05e65bb773dba0
+SHA1: efae4749342124fa282500792b685c49022f7006
+SHA256: 7d6b6523628b6740a9baa676ee82e6cfceeffd79fef595768f83a1a81a5e06d6
 Section: php
 Priority: optional
 Homepage: https://relay.so

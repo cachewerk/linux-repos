@@ -235,6 +235,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp74-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2013
+Depends: libc6 (>= 2.17), lsphp74-common, lsphp74-igbinary, lsphp74-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp74-relay-0.63.0-php7.4-jammy_arm64.deb
+Size: 845586
+MD5sum: 955936d0530e143faba4b8524247f14b
+SHA1: 17634f7a77d6f0ce75b71013f3c5291f28f3340d
+SHA256: e8e7828157ffc9846b66d820259686f2769e7cc3e712cafbfe391843f76d6b7f
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp80-relay
 Version: 0.20.0
 Architecture: arm64
@@ -463,6 +484,27 @@ Size: 914918
 MD5sum: 4d32e1130910317a9e17add454806f2f
 SHA1: 659a9174b3a94ab1c9ed0e6f0710cdf78d92836b
 SHA256: d4d57bacf10dc07eaf8c63b7f359b9f8da76a6feaa5bb88cfe4fa5da6c9fa3ef
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp80-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2328
+Depends: libc6 (>= 2.17), lsphp80-common, lsphp80-igbinary, lsphp80-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp80-relay-0.63.0-php8.0-jammy_arm64.deb
+Size: 924192
+MD5sum: e0e7be9e47ab6762289a3bd5d6b516ec
+SHA1: c16f52f981883f9e19e5e76e0c9657cdc1beadb8
+SHA256: ad2eb2eb6c0fead2dbf33e5ebbb5d5c8b9f41ae2667f923ac4e8eb7197805427
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -709,6 +751,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp81-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2328
+Depends: libc6 (>= 2.17), lsphp81-common, lsphp81-igbinary, lsphp81-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp81-relay-0.63.0-php8.1-jammy_arm64.deb
+Size: 924804
+MD5sum: 52c8706d2190be8370d11e76cf8cff06
+SHA1: 1a881cd58b8427a8392e5fe619a9c63a3b74c7a4
+SHA256: 851493e6f9f2ccd9951cb5b4283fe2dc9fd44988f25265f4b650cd5ee4b73ec3
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp82-relay
 Version: 0.20.0
 Architecture: arm64
@@ -937,6 +1000,27 @@ Size: 925300
 MD5sum: 329c8381aad328441ab84b10e085afbd
 SHA1: a299fdafd972425606e75fb2333d1219bbe34fa7
 SHA256: 1eaaa953b7d0689b081d8988b5a94c96e8ec45bd27655b9ecebd0f9efad2f46e
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp82-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2348
+Depends: libc6 (>= 2.17), lsphp82-common, lsphp82-igbinary, lsphp82-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp82-relay-0.63.0-php8.2-jammy_arm64.deb
+Size: 935688
+MD5sum: df19179242a8ba1f29c91f87e41effa7
+SHA1: e03a58bd1d1f061a655662bbc50c256b8a68a218
+SHA256: 7db5ed13a86cae28b43ab7e04555ae4cb8c18c6ec6a113f033a0692d26110196
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1183,6 +1267,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp83-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2344
+Depends: libc6 (>= 2.17), lsphp83-common, lsphp83-igbinary, lsphp83-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp83-relay-0.63.0-php8.3-jammy_arm64.deb
+Size: 935830
+MD5sum: 5939089d555ef04ff715d0c5e9debf36
+SHA1: 41685853173f6b95312203ddc1ee5fc87fef96ae
+SHA256: 18c1b96f604afecaf73078a7de157b706d021920c602d9df0137155b8e13b3f3
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp84-relay
 Version: 0.20.0
 Architecture: arm64
@@ -1411,6 +1516,27 @@ Size: 924966
 MD5sum: 55a1e983d46c62b557822b80da246b70
 SHA1: ef803e35ca1c9ef00c9bf33f6b2d2e0bd4fd912f
 SHA256: a9d33eeae3cf3194789969eb42469c565f3b7912c540f237d05d5e707d77b889
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp84-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2364
+Depends: libc6 (>= 2.17), lsphp84-common, lsphp84-igbinary, lsphp84-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp84-relay-0.63.0-php8.4-jammy_arm64.deb
+Size: 934100
+MD5sum: f189b5187ca9173578e1f2b2a5565d70
+SHA1: b76529c55acdab8f2677510eb5d403e8a38448d2
+SHA256: 55ad7c05366864924910609f06317608edb81802c64a899b0afeb0943f475ec7
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1657,6 +1783,27 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: lsphp85-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2373
+Depends: libc6 (>= 2.17), lsphp85-common, lsphp85-igbinary, lsphp85-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp85-relay-0.63.0-php8.5-jammy_arm64.deb
+Size: 935198
+MD5sum: 9c1b141dca1d69c37ea501e108eabc06
+SHA1: 9b25db7ac610e64aeb9ee9b9182ce76243eadf39
+SHA256: 4ceb779ec7ed0ec6171d55926cb4a1522dff993d758f08659bec9801fd0b835b
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: lsphp86-relay
 Version: 0.62.0
 Architecture: arm64
@@ -1669,6 +1816,27 @@ Size: 929564
 MD5sum: 79ab0314e72b700950d6007f6a4f04ff
 SHA1: c8cd0d970ad5f307219c4d1145df7fd726d70e51
 SHA256: 604527d55d78261b44708e35416de25d47ca8a266916ac392551f78eb51bf447
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: lsphp86-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2360
+Depends: libc6 (>= 2.17), lsphp86-common, lsphp86-igbinary, lsphp86-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Filename: pools/jammy/v0.63.0/lsphp86-relay-0.63.0-php8.6-jammy_arm64.deb
+Size: 938154
+MD5sum: 9e8a6a93062b5ac7c556d7ec4a0c8e4f
+SHA1: 46b470dfb03c3e4ae2a8382480af185ff1c53161
+SHA256: a20f9dc40f51186dd3ea1ac5ff1a5acceb44129bc8cddd6911ba75ecf3a62a07
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -1905,6 +2073,26 @@ Size: 21712
 MD5sum: 72dbf003e954fd899d866a839bd8baea
 SHA1: 456a47f8c1eb5a799aacde5249e8fc6ae992b7c5
 SHA256: ccde03233656c6f1ad09ca92904f1028008df887f4c25f5d81d0f9756f598855
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Relay metapackage for PHP 8.6
+ This dependency metapackage pulls in the Relay extension for PHP
+ 8.6.
+License: Proprietary
+
+Package: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 33
+Pre-Depends: php-common
+Depends: php8.6-relay, php8.6-igbinary, php8.6-msgpack
+Filename: pools/jammy/v0.63.0/php-relay-0.63.0-php8.6-jammy_arm64.deb
+Size: 23020
+MD5sum: fa75d30121e8cc3013daa1ce367a07b6
+SHA1: 1566d403945b215c5fa180159f141899e321b20c
+SHA256: e0857d92528b3d3272eb4c57f67c66eb1c5f5f74197fbc87b05d6e6478309d0f
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -2189,6 +2377,31 @@ Size: 833368
 MD5sum: 195e77f6a49f5fe3fde55015d1c6193d
 SHA1: 54c7bc626eaac800a49be3809733baec2d5e2d26
 SHA256: 7ea3480dab8012d18444fa7fa7a5578e26ed449137526c51349237bdeb542537
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php7.4-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2012
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php7.4-common, php7.4-igbinary, php7.4-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php7.4-relay-0.63.0-php7.4-jammy_arm64.deb
+Size: 845794
+MD5sum: 501634e11ce60186f9ba7c4f067dc530
+SHA1: 8e61a7e1ccd78af5e581de852ee303b07a25ebd2
+SHA256: 2f5dce59f47b612726fa2b0912d19071a80404926d79632bd249de161b9e15dd
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -2483,6 +2696,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.0-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2328
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.0-common, php8.0-igbinary, php8.0-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.0-relay-0.63.0-php8.0-jammy_arm64.deb
+Size: 923776
+MD5sum: 364f42128dcd9b15ee30509da177582f
+SHA1: 6f517baa1ddb6281e9b2788ef043877b8678ff55
+SHA256: 0ec216e200d5097fbddab7f2d4c0963c7bd5329eb69ecfb6bb5b3ad5b9c7634b
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.1-relay
 Source: php-relay
 Version: 0.20.0
@@ -2759,6 +2997,31 @@ Size: 915848
 MD5sum: fdf376de8140af0d94d513fa4503d43e
 SHA1: 7ae1f12e105895fb76c9a218bba84edaf9838ecb
 SHA256: ab8a3c5fcb921eb43215dc49f80b7b30535b6b6f26344e8707d50da433d85630
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.1-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2328
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.1-common, php8.1-igbinary, php8.1-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.1-relay-0.63.0-php8.1-jammy_arm64.deb
+Size: 924950
+MD5sum: 6b5f39088a71980418b7198752f7b5e8
+SHA1: 13edbdaae3e29e68f7053dd6b90db0812a4f7758
+SHA256: 9863b05084669236c5b8fdeef0588410ab59991200aa4163782ff5b1c6868d8c
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -3053,6 +3316,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.2-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2348
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.2-common, php8.2-igbinary, php8.2-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.2-relay-0.63.0-php8.2-jammy_arm64.deb
+Size: 935826
+MD5sum: 782c23c2cb84a2a0537696f48067d01b
+SHA1: 9f8d372981394ef7d6ed31356944f1fdbb64b3cc
+SHA256: dc02c0a908bbb1b0773e566383e644f42d1e2338297c11ea92b3c5de7fd234d9
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.3-relay
 Source: php-relay
 Version: 0.20.0
@@ -3329,6 +3617,31 @@ Size: 927058
 MD5sum: a1208fffa8939efc09405f6b0995b3c3
 SHA1: 7e2a2729452d75920e33ad496c8b3593b8976141
 SHA256: 14828feb3782ce4ba3968b3c12001ba674b72e908e3f8ceb2d373859806345ae
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.3-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2344
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.3-common, php8.3-igbinary, php8.3-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.3-relay-0.63.0-php8.3-jammy_arm64.deb
+Size: 936078
+MD5sum: 6a1325e19c4c95251490d83a575ecff6
+SHA1: 0b65ff04614d267223017eee97bf35a62f6a64b8
+SHA256: c40337b99fddfb855b38aeac0b3fadced089afa3b0095794d379c6138b9ecaff
 Section: php
 Priority: optional
 Homepage: https://relay.so
@@ -3623,6 +3936,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.4-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2364
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.4-common, php8.4-igbinary, php8.4-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.4-relay-0.63.0-php8.4-jammy_arm64.deb
+Size: 934386
+MD5sum: 66bf2d6f9408cf1bd310fc1ccdb5d1e0
+SHA1: 10e04b88268e9d27a930cfaca90cea1545fd47f3
+SHA256: cd5c7195eab3fdee8921415c537f046f95aefb2a2726a41ba6a600795056f2ee
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.5-relay
 Source: php-relay
 Version: 0.20.0
@@ -3908,6 +4246,31 @@ Description: Fastest Redis client for PHP
  PHP process, avoiding network round trips.
 License: Proprietary
 
+Package: php8.5-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2372
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.5-common, php8.5-igbinary, php8.5-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.5-relay-0.63.0-php8.5-jammy_arm64.deb
+Size: 935404
+MD5sum: a0577a76dac39d5f93997ecd2d4a661b
+SHA1: 63da27d8db25714e4c12be43f45016c61679a9ed
+SHA256: b3155aeff71424a27cc65416d8992e8ca289cef624c197ded895d7abb332faf6
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
 Package: php8.6-relay
 Source: php-relay
 Version: 0.62.0
@@ -3924,6 +4287,31 @@ Size: 929584
 MD5sum: de2eda3624416871f73ca9d0a3578496
 SHA1: 170464ff6684fdd1867b0557e30e73be3a554225
 SHA256: c8beac0afff951c1a40b7781857d99d08afe0a17d160c64d858c3bb1b9d88159
+Section: php
+Priority: optional
+Homepage: https://relay.so
+Description: Fastest Redis client for PHP
+ 100x faster cache reads, near-zero bandwidth, no code changes required.
+ Relay keeps a partial replica of the Redis or Valkey data set inside the
+ PHP process, avoiding network round trips.
+License: Proprietary
+
+Package: php8.6-relay
+Source: php-relay
+Version: 0.63.0
+Architecture: arm64
+Maintainer: Relay Team <hello@cachewerk.com>
+Installed-Size: 2360
+Pre-Depends: php-common
+Depends: libc6 (>= 2.17), php8.6-common, php8.6-igbinary, php8.6-msgpack
+Recommends: liblz4-1 (>= 0.0~r130), libzstd1 (>= 1.3.2)
+Replaces: php-relay (<< 0.63.0)
+Provides: php-relay
+Filename: pools/jammy/v0.63.0/php8.6-relay-0.63.0-php8.6-jammy_arm64.deb
+Size: 938366
+MD5sum: 75fb38c4b9f2d5eef38a81a14d862a53
+SHA1: 78053279c3cc47bd184d8bd12a4e593086524302
+SHA256: d6d1505ebb9ca5544f8401f6e8584e1f8fa52fba3d0ae6f60193403a09f58f8e
 Section: php
 Priority: optional
 Homepage: https://relay.so
